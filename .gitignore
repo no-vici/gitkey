@@ -1,0 +1,8 @@
+/target/
+.agents
+/knowledge/
+*.txt
+*.tuc
+*.log
+*.pgf
+assets/m_k_i_v_*.pdf
